@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edge Meter Corp — Three Things at Once</title>
+  <meta name="description" content="Every electricity payment processed through an EMC meter simultaneously settles a financial obligation, generates a structured credit record, and creates a data asset.">
+  <link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<nav class="nav nav--dark">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo"><img src="logo.png" alt="Edge Meter Corp"></a>
+    <div class="nav__links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="approach.html">Our Approach</a>
+      <a href="insights.html">Insights</a>
+      <a href="contact.html" class="nav__cta">Get in touch</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__inner">
+    <p class="eyebrow fade-up" style="margin-bottom:20px;">Three Things at Once</p>
+    <h1 class="hero__headline fade-up">Turning energy consumption<br>into <em>financial infrastructure.</em></h1>
+    <p class="hero__sub fade-up">Every electricity payment processed through an EMC meter simultaneously settles a financial obligation, generates a structured credit record, and creates a data asset. That is not a product feature &mdash; it is the founding premise of the company.</p>
+    <div class="fade-up" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
+      <a href="approach.html" class="btn--ghost-light">See how it works <svg viewBox="0 0 14 14"><path d="M1 7h12M8 3l4 4-4 4"/></svg></a>
+      <a href="contact.html" class="btn--ghost-light" style="border-color:var(--gold);color:var(--gold);">Speak with us <svg viewBox="0 0 14 14"><path d="M1 7h12M8 3l4 4-4 4"/></svg></a>
+    </div>
+    <!-- Stats strip -->
+    <div class="fade-up" style="margin-top:48px;display:flex;gap:40px;flex-wrap:wrap;">
+      <div style="border-left:3px solid var(--gold);padding-left:16px;">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#FAFAF8;">30,000</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(250,250,248,0.45);">Relay cycles rated</div>
+      </div>
+      <div style="border-left:3px solid var(--gold);padding-left:16px;">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#FAFAF8;">&plusmn;0.5%</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(250,250,248,0.45);">Active energy accuracy</div>
+      </div>
+      <div style="border-left:3px solid var(--gold);padding-left:16px;">
+        <div style="font-family:var(--serif);font-size:32px;font-weight:300;color:#FAFAF8;">IP68</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(250,250,248,0.45);">All-weather rated</div>
+      </div>
+    </div>
+  </div>
+  <!-- Abstract network SVG -->
+  <svg class="hero__graphic" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#B8943F" stop-opacity="0.3"/>
+        <stop offset="100%" stop-color="#B8943F" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="200" cy="200" r="80" fill="url(#glow)"><animate attributeName="r" values="80;88;80" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="200" r="6" fill="#B8943F" opacity="0.9"><animate attributeName="r" values="6;7;6" dur="3s" repeatCount="indefinite"/></circle>
+    <g stroke="#B8943F" stroke-width="0.5" opacity="0.25">
+      <line x1="200" y1="200" x2="100" y2="80"/><circle cx="100" cy="80" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="320" y2="100"/><circle cx="320" cy="100" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="340" y2="240"/><circle cx="340" cy="240" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="280" y2="340"/><circle cx="280" cy="340" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="120" y2="320"/><circle cx="120" cy="320" r="3" fill="#B8943F"/>
+      <line x1="200" y1="200" x2="70" y2="200"/><circle cx="70" cy="200" r="3" fill="#B8943F"/>
+    </g>
+  </svg>
+</section>
+
+<!-- VILLAIN SECTION — make them feel the problem -->
+<section class="section section--dark">
+  <div class="container">
+    <p class="eyebrow fade-up" style="margin-bottom:24px;color:rgba(184,148,63,0.6);">The current system is a collection of known failures</p>
+    <div class="villains">
+      <div class="villain fade-up">
+        <p class="villain__quote">&ldquo;The customer drives to a kiosk, copies a 20-digit code, and types it into a meter designed in 1990. The process has not changed.&rdquo;</p>
+        <a href="payment-terminal.html" class="villain__link">Read: Payment Terminal &rarr;</a>
+      </div>
+      <div class="villain fade-up">
+        <p class="villain__quote">&ldquo;The utility has perfect visibility at the substation and none at the connection point. The last mile of the grid is dark.&rdquo;</p>
+        <a href="utility-metering.html" class="villain__link">Read: Utility Metering &rarr;</a>
+      </div>
+      <div class="villain fade-up">
+        <p class="villain__quote">&ldquo;Payment behaviour that proves creditworthiness accumulates on a mechanical dial that no bank has ever read.&rdquo;</p>
+        <a href="financial-identity.html" class="villain__link">Read: Financial Identity &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THESIS STRIP -->
+<div class="thesis">
+  <div class="container">
+    <p class="thesis__text fade-up">&ldquo;The electricity meter has always been more than a billing device. At every connection point, in every market, it sits at the intersection of energy consumption, financial settlement, and behavioural evidence of creditworthiness. Conventional metering infrastructure has captured only the first of these for over a century.&rdquo;</p>
+  </div>
+</div>
+
+<!-- THE ECOSYSTEM WIN -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow fade-up" style="margin-bottom:12px;">The Alignment</p>
+    <h2 class="section__title fade-up">One device. Three parties<br>who finally win together.</h2>
+    <div class="pillars fade-up" style="grid-template-columns:1fr 1fr 1fr;margin-top:40px;">
+      <div class="pillar pillar--utility">
+        <h3 class="pillar__title">The Utility</h3>
+        <p class="pillar__body" style="font-weight:500;margin-bottom:8px;color:var(--blue);">Stops the leak.</p>
+        <p class="pillar__body">Real-time visibility at every connection point. Anti-tamper detection. Power quality monitoring. Remote switching. The utility stops losing revenue it never knew it was losing.</p>
+      </div>
+      <div class="pillar pillar--payment" style="border:2px solid var(--gold);position:relative;">
+        <div style="position:absolute;top:-12px;left:20px;background:var(--gold);color:#fff;font-family:var(--mono);font-size:9px;letter-spacing:0.12em;text-transform:uppercase;padding:3px 10px;border-radius:2px;">Featured</div>
+        <h3 class="pillar__title" style="color:var(--gold);">The Bank</h3>
+        <p class="pillar__body" style="font-weight:500;margin-bottom:8px;color:var(--gold);">Reads the proof.</p>
+        <p class="pillar__body">Every payment creates a timestamped transaction record. The most reliable credit data in the world &mdash; consistent micro-payment behaviour over years &mdash; now structured, readable, and actionable.</p>
+      </div>
+      <div class="pillar pillar--identity">
+        <h3 class="pillar__title" style="color:var(--mid);">The Consumer</h3>
+        <p class="pillar__body" style="font-weight:500;margin-bottom:8px;color:var(--mid);">Never thinks about it.</p>
+        <p class="pillar__body">Same mobile money interface. No token. No kiosk. No 20-digit code. Power on. Bill paid. Credit history building. Financial identity created without changing behaviour.</p>
+      </div>
+    </div>
+    <p class="fade-up" style="text-align:center;margin-top:36px;font-family:var(--mono);font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--light);">One device &middot; Three functions &middot; One infrastructure</p>
+  </div>
+</section>
+
+<!-- THE FIRMWARE QUOTE -->
+<section class="section section--alt">
+  <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,80px);align-items:center;">
+    <div class="fade-up">
+      <p style="font-family:var(--serif);font-size:clamp(22px,2.8vw,30px);font-weight:300;font-style:italic;line-height:1.4;color:var(--navy);">&ldquo;We did not set out to build a meter. We set out to build a network. The meter is how the firmware gets installed.&rdquo;</p>
+    </div>
+    <div class="fade-up">
+      <p style="font-size:15px;line-height:1.7;color:var(--mid);margin-bottom:16px;">Edge Meter Corp is a solutions company. The meter gets you in the door. The network changes the economics of everything behind it.</p>
+      <p style="font-size:15px;line-height:1.7;color:var(--mid);">Once the network exists, the firmware intelligence and the syndicated data create durable, compounding value &mdash; for the utility, the bank, the PAYGO company, and the consumer whose first electricity payment becomes the first entry in their credit history.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="cta-band__title fade-up">A specific problem deserves<br><em>a specific solution.</em></h2>
+    <a href="contact.html" class="btn--ghost-light fade-up">Start the conversation <svg viewBox="0 0 14 14"><path d="M1 7h12M8 3l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <div class="footer__logo"><img src="logo.png" alt="Edge Meter Corp"><span class="footer__logo-text">Edge Meter Corp</span></div>
+      <p class="footer__tagline">Turning energy consumption into financial infrastructure.</p>
+    </div>
+    <div>
+      <p class="footer__head">Company</p>
+      <ul class="footer__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="approach.html">Our Approach</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head">Capabilities</p>
+      <ul class="footer__links">
+        <li><a href="utility-metering.html">Utility Metering</a></li>
+        <li><a href="payment-terminal.html">Payment Terminal</a></li>
+        <li><a href="ai-data-platform.html">AI Data Platform</a></li>
+        <li><a href="financial-identity.html">Financial Identity</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer__head">Contact</p>
+      <ul class="footer__links">
+        <li><a href="mailto:info@edgemetercorp.com">info@edgemetercorp.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__copy">&copy; 2026 Edge Meter Corp. All rights reserved.</p>
+    <p class="footer__addr">2251 N. Rampart Blvd #128, Las Vegas, NV 89128</p>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
